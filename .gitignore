@@ -137,3 +137,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+#otras cosas
+*.html
+*.fla
+*.swf
+suma flecha.js
+suma.js
+selectores.cssgit
+v.png
+videoplayback.weba
